@@ -1,0 +1,15 @@
+**QR-bill specification**
+
+The basic specification document.
+
+- [SIX – Swiss Implementation Guidelines QR-bill](https://www.paymentstandards.ch/dam/downloads/ig-qr-bill-en.pdf) (PDF, English)
+- [SIX – Schweizer Implementation Guidelines QR-Rechnung](https://www.paymentstandards.ch/dam/downloads/ig-qr-bill-de.pdf) (PDF, German)
+
+**Swiss Payment Standards 2018 / ISO 20022**
+
+Additional document relevant for character set and message mapping
+
+- [SIX - Swiss Payment Standards 2018](https://www.six-interbank-clearing.com/dam/downloads/en/standardization/iso/swiss-recommendations/implementation-guidelines-ct.pdf) (PDF, English, mainly see appendix C and D)
+- [SIX – Swiss Payment Standards 2018](https://www.six-interbank-clearing.com/dam/downloads/de/standardization/iso/swiss-recommendations/implementation-guidelines-ct.pdf) (PDF, German, mainly see appendix C and D)
+
+If you know about more documentations relevant for the QR-bill implementation, please add it to this page.
