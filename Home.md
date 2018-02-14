@@ -2,4 +2,4 @@
 
 
 
-![QR Bill](images/qr-invoice.png)
+![QR Bill](/images/qr-invoice.png)
