@@ -1,1 +1,1 @@
-![QR Invoice Example 1](images/qr-invoice-e1.svg)
+![QR Invoice Example 1](images/qr-invoice-e1.svg?sanitize=true)
