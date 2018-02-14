@@ -4,5 +4,5 @@ This wiki provides additional information about the open-source Java library for
 
 - [Java API documentation](https://www.codecrete.net/qrbill-javadoc/)
 - [Create a QR invoice](https://www.codecrete.net/qrbill) (using this library)
-- [Reference documents](https://github.com/manuelbl/SwissQRBill/wiki/Reference-Information)
+- [Reference documents](Reference-Information)
 - [Payment part examples](https://www.codecrete.net/qrbill/examples)
