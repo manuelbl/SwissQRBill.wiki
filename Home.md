@@ -1,5 +1,4 @@
-# Welcome to the Swiss QR Bill Java library
+# Welcome to the Wiki of the Swiss QR Bill Java library
 
-Text
-
-![QR Bill](images/qr-invoice.png)
+- [Java API documentation](https://www.codecrete.net/qrbill-javadoc/)
+- [Create a QR invoice](https://www.codecrete.net/qrbill) (using this library)
