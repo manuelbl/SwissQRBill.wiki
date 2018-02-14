@@ -1,1 +1,1 @@
-![QR Invoice Example 1](images/qr-invoice-e1.svg?sanitize=true)
+![QR Invoice Example 1](https://raw.githubusercontent.com/wiki/manuelbl/SwissQRBill/images/qr-invoice-e1.svg?sanitize=true)
