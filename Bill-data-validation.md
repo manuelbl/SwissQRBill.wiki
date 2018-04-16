@@ -1,7 +1,13 @@
-Before a QR bill payment part is generated, the bill data is validated and modified to comply with the [Swiss Implementation Guidelines QR-bill (IGQR)](https://www.paymentstandards.ch/dam/downloads/ig-qr-bill-en.pdf). The validation returns:
+Before a QR bill payment part is generated, the bill data is validated and possibly modified to comply with the [Swiss Implementation Guidelines QR-bill (IGQR)](https://www.paymentstandards.ch/dam/downloads/ig-qr-bill-en.pdf). The validation returns:
 
 * A list of messages (either errors or warnings)
 * The bill data (possibly modified)
+
+Each message consists of:
+
+* **Message key**. The message key is a language-neutral key that specifies the error or warning. See below for all possible message keys.
+* **Field key**. The field key refers to the affected field. See below for all possible field keys.
+* **Type**. It is either *error* or *warning*. If the validation results in one or more errors, the payment part cannot be generated.
 
 The validation can also be run independently from the payment part generation. 
 
@@ -24,10 +30,9 @@ The following data modifications are made silently, i.e. without adding a messag
 | IBAN     | All whitespace removed | For the visible text on the payment part, spaces are inserted again to create groups of characters. |
 | Reference | All whitespace removed | For the visible text on the payment part, spaces are inserted again to create groups of characters. |
 | Reference | For QR references, leading 0s are added to increase the length to 27 characters |  |
-| Currency | Converted to uppercase | |
+| Currency | Converted to upper case | |
 | Amount | Rounded to a multiple of 0.01 CHF or EUR | |
-
-
+| Country | Converted to upper case | |
 
 
 ## Data modifications with warnings
@@ -42,6 +47,8 @@ The following modifications are made. For each affected field, a warning message
 
 ## Error messages
 
+The following error messages are generated in case a validation fails:
+
 | Message key         | Error               | Affected fields |
 | :---                | :---                | :---            |
 | field_is_mandatory  | The value is *null* or empty but the field is mandatory | Mandatory and dependent fields according to IGQR 3.3.1 |
@@ -51,6 +58,43 @@ The following modifications are made. For each affected field, a warning message
 | account_is_valid_iban | The IBAN is invalid: it uses invalid characters, has an invalid check digit or is not 21 characters long | IBAN |
 | valid_iso11649_creditor_ref | The reference numbers starts with RF but is invalid: it uses invalid characters, has an invalid length or invalid check digit | Reference |
 | valid_qr_ref_no | The QR reference number is invalid: it uses invalid characters, is too long or has an invalid check digit | Reference |
-| mandatory_for_qr_iban | The IBAN contains a QR-IID (a number between 30000 and 31999 at positions 5 to 9), so the reference number is mandatory. However, an *null* or an empty string was found. | Reference |
+| mandatory_for_qr_iban | The IBAN contains a QR-IID (a number between 30000 and 31999 at positions 5 to 9), so the reference number is mandatory. However, *null* or an empty string was found. | Reference |
 | valid_country_code | The country code is invalid. Expected format: two letters | Country of creditor, ultimate creditor and debitor |
 
+### Note on mandatory fields
+
+The creditor is mandatory and consists of six fields. Out of this six fields, *name*, *postal code*, *city* and *country* are mandatory. If the creditor is completely missing, four error messages will be added - one for each of the four mandatory fields.
+
+The ultimate creditor and the debtor are optional and each one consist of six fields as well. If all the fields are empty or *null*, the ultimate creditor or the debtor is assumed to be omitted and no error is generated. If a single field is not empty or *null*, then the ultimate creditor or the debtor is assumed to be present and the four mandatory fields are checked: for each one that is empty or *null*, an error messages is added.
+
+## Field keys
+
+| Field    | Field key  |
+| :---     | :---       |
+| Version | version |
+| Coding type | codingType |
+| Language | language |
+| Currency | currency |
+| Amount | amount |
+| IBAN | account |
+| Creditor name | creditor.name |
+| Creditor street | creditor.street |
+| Creditor house number | creditor.houseNo |
+| Creditor postal code | creditor.postalCode |
+| Creditor town | creditor.town |
+| Creditor country code | creditor.countryCode |
+| Ultimate creditor name | finalCreditor.name |
+| Ultimate creditor street | finalCreditor.street |
+| Ultimate creditor house number | finalCreditor.houseNo |
+| Ultimate creditor postal code | finalCreditor.postalCode |
+| Ultimate creditor town | finalCreditor.town |
+| Ultimate creditor country code | finalCreditor.countryCode |
+| Reference | referenceNo |
+| Additional information | additionalInfo |
+| Debtor name | debtor.name |
+| Debtor street | debtor.street |
+| Debtor house number | debtor.houseNo |
+| Debtor postal code | debtor.postalCode |
+| Debtor town | debtor.town |
+| Debtor country code | debtor.countryCode |
+| Due date | dueDate |
