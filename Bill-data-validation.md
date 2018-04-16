@@ -61,7 +61,7 @@ The following error messages are generated in case a validation fails:
 | mandatory_for_qr_iban | The IBAN contains a QR-IID (a number between 30000 and 31999 at positions 5 to 9), so the reference number is mandatory. However, *null* or an empty string was found. | Reference |
 | valid_country_code | The country code is invalid. Expected format: two letters | Country of creditor, ultimate creditor and debitor |
 
-### Note on mandatory fields
+### Note on mandatory and dependent fields
 
 The creditor is mandatory and consists of six fields. Out of this six fields, *name*, *postal code*, *city* and *country* are mandatory. If the creditor is completely missing, four error messages will be added - one for each of the four mandatory fields.
 
