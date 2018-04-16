@@ -9,7 +9,7 @@ Each message consists of:
 * **Field key**. The field key refers to the affected field. See below for all possible field keys.
 * **Type**. It is either *error* or *warning*. If the validation results in one or more errors, the payment part cannot be generated.
 
-The validation can also be run independently from the payment part generation. 
+The validation can also be run independently from the payment part generation. In particular, it can also be run as part of decoding the text embedded in the QR code.
 
 
 ## Data modifications without warnings
@@ -60,6 +60,14 @@ The following error messages are generated in case a validation fails:
 | valid_qr_ref_no | The QR reference number is invalid: it uses invalid characters, is too long or has an invalid check digit | Reference |
 | mandatory_for_qr_iban | The IBAN contains a QR-IID (a number between 30000 and 31999 at positions 5 to 9), so the reference number is mandatory. However, *null* or an empty string was found. | Reference |
 | valid_country_code | The country code is invalid. Expected format: two letters | Country of creditor, ultimate creditor and debitor |
+| valid_data_structure | The embedded QR code text has an invalid format | QR Type† |
+| supported_version | The embedded QR code text uses a version not supported by this library | Version† |
+| supported_coding_type | The embedded QR code text uses a coding type not supported by this library | Coding type† |
+| valid_number | The amount is not a number (e.g. contains letters) | Amount† |
+| valid_date | The due date is not a date (violates date format, contains invalid characters) | Due date† |
+
+† Error messages marked with a dagger (†) can only occur when the embedded QR code text is parsed and validated. If the text has a completely invalid format, the message *valid_data_structure* is generated with a reference to the *QR Type* field.
+
 
 ### Note on mandatory and dependent fields
 
@@ -71,6 +79,7 @@ The ultimate creditor and the debtor are optional and each one consist of six fi
 
 | Field    | Field key  |
 | :---     | :---       |
+| QR Type | qrText |
 | Version | version |
 | Coding type | codingType |
 | Language | language |
