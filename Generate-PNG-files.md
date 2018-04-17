@@ -1,6 +1,6 @@
 Vector file formats (such as PDF or SVG) are a good fit for QR bills. Raster image file formats such as PNG are a bad fit for QR bills as the QR code requires a high resolution and does not properly align with the raster. (JPEG is particularly bad as the compression is optimized for photographs and not document). In certain situations however, PNG is the only option.
 
-To generate PNG files, add the [PNGCanvas](https://github.com/manuelbl/SwissQRBill/blob/master/generator/src/test/java/net/codecrete/qrbill/ext/PNGCanvas.java) class to your project. Then create the QR bill by passing a `PNGCanvas` instance:
+To generate PNG files, create the QR bill by passing a `PNGCanvas` instance:
 
     package net.codecrete.qrbill.examples;
     
@@ -8,7 +8,7 @@ To generate PNG files, add the [PNGCanvas](https://github.com/manuelbl/SwissQRBi
     import net.codecrete.qrbill.generator.Bill;
     import net.codecrete.qrbill.generator.QRBill;
     
-    import net.codecrete.qrbill.ext.PNGCanvas;
+    import net.codecrete.qrbill.canvas.PNGCanvas;
 
     import java.io.IOException;
     import java.nio.file.Files;
