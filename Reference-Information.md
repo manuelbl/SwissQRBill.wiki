@@ -2,8 +2,11 @@
 
 The basic specification document.
 
-- [SIX – Swiss Implementation Guidelines QR-bill](https://www.paymentstandards.ch/dam/downloads/ig-qr-bill-en.pdf) (PDF, English)
+- [SIX – Swiss Implementation Guidelines QR-bill](https://www.paymentstandards.ch/dam/downloads/ig-qr-bill-de.pdf) (PDF, English)
 - [SIX – Schweizer Implementation Guidelines QR-Rechnung](https://www.paymentstandards.ch/dam/downloads/ig-qr-bill-de.pdf) (PDF, German)
+- [SIX - Technical information about QR-IID and QR-IBAN](https://www.paymentstandards.ch/dam/downloads/qr-iid_qr-iban-en.pdf) (PDF, English)
+- [SIX - Fachliche Informationen zur QR-IID und QR-IBAN](https://www.paymentstandards.ch/dam/downloads/qr-iid_qr-iban-de.pdf) (PDF, German)
+- [SIX - Verarbeitungsregeln QR-Rechnung](https://www.paymentstandards.ch/dam/downloads/processing-rules-de.pdf) (PDF, German)
 
 **Swiss Payment Standards 2018 / ISO 20022**
 
