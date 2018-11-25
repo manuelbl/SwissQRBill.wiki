@@ -51,15 +51,17 @@ The following error messages are generated in case a validation fails:
 
 | Message key         | Error               | Affected fields |
 | :---                | :---                | :---            |
-| field_is_mandatory  | The value is *null* or empty but the field is mandatory | Mandatory and dependent fields according to IGQR 3.3.1 |
+| field_is_mandatory  | The value is *null* or empty but the field is mandatory | Mandatory and dependent fields according to IGQR 4.3.3 |
 | amount_in_valid_range | The amount is either < 0.01 or > 999999999.99 | Amount |
 | currency_is_chf_or_eur | The currency is neither CHF nor EUR | Currency |
 | account_is_ch_li_iban | The IBAN does not start with CH or LI | IBAN |
 | account_is_valid_iban | The IBAN is invalid: it uses invalid characters, has an invalid check digit or is not 21 characters long | IBAN |
-| valid_iso11649_creditor_ref | The reference numbers starts with RF but is invalid: it uses invalid characters, has an invalid length or invalid check digit | Reference |
-| valid_qr_ref_no | The QR reference number is invalid: it uses invalid characters, is too long or has an invalid check digit | Reference |
-| mandatory_for_qr_iban | The IBAN contains a QR-IID (a number between 30000 and 31999 at positions 5 to 9), so the reference number is mandatory. However, *null* or an empty string was found. | Reference |
+| valid_iso11649_creditor_ref | If the IBAN is not a QR IBAN, the reference must be empty or a valid ISO 11649 creditor reference. The non-empty reference does not start with "RF", uses invalid characters, has an invalid length or invalid check digit | Reference |
+| valid_qr_ref_no | If the IBAN is a QR IBAN, the reference must contain a QR reference. The references uses invalid characters, is too long or has an invalid check digit | Reference |
+| mandatory_for_qr_iban | The IBAN contains a QR IBAN (a number between 30000 and 31999 at positions 5 to 9), so the reference number is mandatory. However, *null* or an empty string was found. | Reference |
 | valid_country_code | The country code is invalid. Expected format: two letters | Country of creditor, ultimate creditor and debitor |
+| adress_type_conflict | In the creditor's and debtor's address, either the fields *addressLine1* and *addressLine2* are can be used or the fields *street*, *houseNo*, *postalCode* and *town*. Fields of both sets were used and therefore the address type (*combined elements* or *structured*) is conflicting. | Creditor, Debitor |
+| alt_scheme_max_exceed | The maximum of two alternative schemes (procedures) has been exceeded | Alternative Schemes |
 | valid_data_structure | The embedded QR code text has an invalid format | QR Type† |
 | supported_version | The embedded QR code text uses a version not supported by this library | Version† |
 | supported_coding_type | The embedded QR code text uses a coding type not supported by this library | Coding type† |
