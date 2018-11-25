@@ -59,8 +59,8 @@ The following error messages are generated in case a validation fails:
 | valid_iso11649_creditor_ref | If the IBAN is not a QR IBAN, the reference must be empty or a valid ISO 11649 creditor reference. The non-empty reference does not start with "RF", uses invalid characters, has an invalid length or invalid check digit | Reference |
 | valid_qr_ref_no | If the IBAN is a QR IBAN, the reference must contain a QR reference. The references uses invalid characters, is too long or has an invalid check digit | Reference |
 | mandatory_for_qr_iban | The IBAN contains a QR IBAN (a number between 30000 and 31999 at positions 5 to 9), so the reference number is mandatory. However, *null* or an empty string was found. | Reference |
-| valid_country_code | The country code is invalid. Expected format: two letters | Country of creditor, ultimate creditor and debitor |
-| adress_type_conflict | In the creditor's and debtor's address, either the fields *addressLine1* and *addressLine2* are can be used or the fields *street*, *houseNo*, *postalCode* and *town*. Fields of both sets were used and therefore the address type (*combined elements* or *structured*) is conflicting. | Creditor, Debitor |
+| valid_country_code | The country code is invalid. Expected format: two letters | Country of creditor and debitor |
+| adress_type_conflict | In the creditor's and debtor's address, either the fields *addressLine1* and *addressLine2* are can be used or the fields *street*, *houseNo*, *postalCode* and *town*. Fields of both sets were used and therefore the address type (*combined elements* or *structured*) is conflicting. | Creditor and debitor |
 | alt_scheme_max_exceed | The maximum of two alternative schemes (procedures) has been exceeded | Alternative Schemes |
 | valid_data_structure | The embedded QR code text has an invalid format | QR Type† |
 | supported_version | The embedded QR code text uses a version not supported by this library | Version† |
@@ -73,9 +73,9 @@ The following error messages are generated in case a validation fails:
 
 ### Note on mandatory and dependent fields
 
-The creditor is mandatory and consists of six fields. Out of this six fields, *name*, *postal code*, *city* and *country* are mandatory. If the creditor is completely missing, four error messages will be added - one for each of the four mandatory fields.
+The creditor is mandatory and consists of eight fields. Out of this eight fields, *name* and *country* are mandatory and either *addressLine2* or *postalCode* and *town* are mandatory. If the creditor is completely missing, five error messages will be added - one for each of the five mandatory fields.
 
-The ultimate creditor and the debtor are optional and each one consist of six fields as well. If all the fields are empty or *null*, the ultimate creditor or the debtor is assumed to be omitted and no error is generated. If a single field is not empty or *null*, then the ultimate creditor or the debtor is assumed to be present and the four mandatory fields are checked: for each one that is empty or *null*, an error messages is added.
+The debtor is optional and consist of eight fields. If all the fields are empty or *null*, the debtor is assumed to be omitted and no error is generated. If a single field is not empty or *null*, then the debtor is assumed to be present and the five mandatory fields are checked: for each one that is empty or *null*, an error messages is added.
 
 ## Field keys
 
@@ -84,28 +84,26 @@ The ultimate creditor and the debtor are optional and each one consist of six fi
 | QR Type | qrText |
 | Version | version |
 | Coding type | codingType |
-| Language | language |
 | Currency | currency |
 | Amount | amount |
 | IBAN | account |
 | Creditor name | creditor.name |
+| Creditor street | creditor.addressLine1 |
+| Creditor house number | creditor.addressLine2 |
 | Creditor street | creditor.street |
 | Creditor house number | creditor.houseNo |
 | Creditor postal code | creditor.postalCode |
 | Creditor town | creditor.town |
 | Creditor country code | creditor.countryCode |
-| Ultimate creditor name | finalCreditor.name |
-| Ultimate creditor street | finalCreditor.street |
-| Ultimate creditor house number | finalCreditor.houseNo |
-| Ultimate creditor postal code | finalCreditor.postalCode |
-| Ultimate creditor town | finalCreditor.town |
-| Ultimate creditor country code | finalCreditor.countryCode |
-| Reference | referenceNo |
-| Additional information | additionalInfo |
+| Reference | reference |
+| Unstructured message | unstructuredMessage |
+| Bill information | billInformation |
 | Debtor name | debtor.name |
+| Debtor street | debtor.addressLine1 |
+| Debtor house number | debtor.addressLine2 |
 | Debtor street | debtor.street |
 | Debtor house number | debtor.houseNo |
 | Debtor postal code | debtor.postalCode |
 | Debtor town | debtor.town |
 | Debtor country code | debtor.countryCode |
-| Due date | dueDate |
+| Alternative Schemes | altSchemes |
