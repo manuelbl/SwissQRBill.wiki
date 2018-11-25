@@ -18,13 +18,9 @@
 
 ![QR Invoice Example 5](https://raw.githubusercontent.com/wiki/manuelbl/SwissQRBill/images/qr-invoice-e5.svg?sanitize=true)
 
-**Example 6: Debtor and amount to be filled in, with additional information, in German**
+**Example 6: Debtor and amount to be filled in, with additional information, in Italian**
 
 ![QR Invoice Example 6](https://raw.githubusercontent.com/wiki/manuelbl/SwissQRBill/images/qr-invoice-e6.svg?sanitize=true)
-
-**Example 7: Debtor and amount to be filled in, with additional information, in Italian**
-
-![QR Invoice Example 6](https://raw.githubusercontent.com/wiki/manuelbl/SwissQRBill/images/qr-invoice-e7.svg?sanitize=true)
 
 
 _All examples are SVG images._
