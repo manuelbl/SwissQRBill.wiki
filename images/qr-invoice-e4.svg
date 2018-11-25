@@ -1,135 +1,131 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg width="148.5mm" height="105mm" version="1.1" viewBox="0 0 420.945 297.638" xmlns="http://www.w3.org/2000/svg">
-<g font-family="Helvetica,Arial">
-<rect x="0.75" y="0.75" width="419.945" height="296.638" fill="none" stroke="#666666" stroke-width="0.5"/>
-<g transform="translate(22.677 22.677)">
-<text x="0" y="8.8" font-size="11" font-weight="bold">Sezione pagamento QR-fattura</text>
-<text x="0" y="25.6" font-size="8" font-weight="bold">Sostiene</text>
-<text x="0" y="38.8" font-size="10">Bonifico</text>
+<svg width="210mm" height="105mm" version="1.1" viewBox="0 0 595.276 297.638" xmlns="http://www.w3.org/2000/svg">
+<g font-family="Helvetica,Arial,&quot;Liberation Sans&quot;" transform="translate(0 297.638)">
+<title>Swiss QR Bill</title>
+<rect x="0.25" y="-297.388" width="594.776" height="297.138" fill="none" stroke="#666666" stroke-width="0.5"/>
+<g transform="translate(188.702 -119.367) scale(2.898)">
+<path d="M0,-45h7v1h-7zm8,0h3v1h-3zm4,0h1v1h-1zm3,0h2v2h-2zm5,0h3v1h-3zm6,0h1v1h-1z
+m2,0h2v2h-2zm2,0h1v1h-1zm2,0h1v1h-1zm4,0h1v1h-1zm2,0h7v1h-7zm-38,1h1v6h-1z
+m6,0h1v6h-1zm2,0h1v2h-1zm3,0h1v2h-1zm2,0h1v1h-1zm8,0h2v1h-2zm3,0h2v1h-2z
+m7,0h1v2h-1zm2,-0h1v4h-1zm2,0h1v4h-1zm3,0h1v6h-1zm6,0h1v6h-1zm-42,1h3v3h-3z
+m8,0h1v3h-1zm2,0h1v8h-1zm7,0h1v2h-1zm3,0h1v1h-1zm4,0h2v1h-2zm3,0h1v1h-1z
+m11,-0h3v3h-3zm-31,1h1v3h-1zm5,0h3v1h-3zm4,-0h1v2h-1zm3,0h1v2h-1zm2,0h2v2h-2z
+m4,0h2v2h-2zm5,0h1v1h-1zm4,-0h1v2h-1zm-28,1h1v1h-1zm3,0h1v1h-1zm2,0h1v2h-1z
+m2,0h3v1h-3zm5,0h1v7h-1zm2,0h1v1h-1zm3,0h2v1h-2zm4,0h2v2h-2zm5,0h1v1h-1z
+m-18,1h1v13h-1zm1,-0h1v1h-1zm7,0h1v6h-1zm3,0h1v1h-1zm5,0h1v2h-1zm-31,1h5v1h-5z
+m7,0h1v1h-1zm2,0h1v2h-1zm4,0h1v1h-1zm4,0h1v1h-1zm4,0h1v1h-1zm4,0h1v4h-1z
+m2,0h1v3h-1zm2,0h1v1h-1zm4,0h1v2h-1zm2,0h1v4h-1zm3,0h5v1h-5zm-30,1h1v1h-1z
+m2,0h1v2h-1zm2,0h1v2h-1zm12,0h1v2h-1zm2,0h1v2h-1zm2,0h1v1h-1zm2,0h1v1h-1z
+m-31,1h1v2h-1zm3,0h6v1h-6zm12,0h1v3h-1zm3,0h2v2h-2zm3,0h3v1h-3zm12,0h1v1h-1z
+m4,0h1v1h-1zm3,0h1v2h-1zm2,0h3v2h-3zm-41,1h2v1h-2zm6,0h1v1h-1zm2,0h2v1h-2z
+m20,0h4v1h-4zm5,0h2v3h-2zm4,0h1v1h-1zm3,0h1v1h-1zm-39,1h2v1h-2zm3,0h2v1h-2z
+m3,0h1v1h-1zm2,0h1v2h-1zm4,0h1v3h-1zm3,0h1v4h-1zm1,0h1v1h-1zm3,0h3v1h-3z
+m4,0h1v1h-1zm6,0h2v1h-2zm6,0h1v3h-1zm2,0h1v3h-1zm4,0h2v3h-2zm-43,1h1v3h-1z
+m1,0h1v1h-1zm2,0h2v2h-2zm6,0h1v3h-1zm3,0h1v1h-1zm10,0h2v2h-2zm6,0h2v2h-2z
+m4,0h1v3h-1zm6,0h1v6h-1zm3,0h2v2h-2zm-36,1h2v1h-2zm3,0h1v1h-1zm3,0h1v3h-1z
+m4,0h1v1h-1zm3,0h4v1h-4zm7,0h1v1h-1zm11,0h1v20h-1zm4,0h1v2h-1zm-38,1h1v2h-1z
+m2,0h1v1h-1zm6,0h1v2h-1zm3,0h1v1h-1zm7,0h1v1h-1zm2,0h1v1h-1zm2,0h1v3h-1z
+m2,0h1v2h-1zm2,0h1v1h-1zm2,0h1v3h-1zm3,0h1v2h-1zm2,0h1v1h-1zm7,0h1v1h-1z
+m-41,1h1v3h-1zm4,0h3v1h-3zm7,0h1v2h-1zm6,0h2v1h-2zm3,0h1v3h-1zm4,0h1v2h-1z
+m2,0h1v1h-1zm10,0h1v3h-1zm4,0h1v1h-1zm2,0h1v1h-1zm-43,1h1v4h-1zm3,0h1v1h-1z
+m4,0h2v1h-2zm6,0h3v2h-3zm4,0h1v1h-1zm3,0h1v1h-1zm2,0h1v1h-1zm9,0h1v1h-1z
+m8,0h1v3h-1zm3,0h1v1h-1zm-40,1h1v1h-1zm3,0h2v1h-2zm5,0h1v2h-1zm8,0h1v1h-1z
+m5,0h1v1h-1zm3,0h1v1h-1zm6,0h2v1h-2zm3,0h1v3h-1zm-32,1h1v1h-1zm2,0h1v1h-1z
+m4,0h1v1h-1zm2,0h2v1h-2zm4,0h1v1h-1zm2,0h1v2h-1zm3,0h1v1h-1zm2,0h1v1h-1z
+m5,0h1v1h-1zm2,0h2v1h-2zm4,0h2v1h-2zm7,0h5v1h-5zm-34,1h3v1h-3zm8,0h1v6h-1z
+m7,0h1v1h-1zm3,0h3v1h-3zm4,0h1v5h-1zm3,0h1v3h-1zm9,0h1v1h-1zm2,0h2v2h-2z
+m2,0h1v1h-1zm-43,1h1v2h-1zm2,0h1v4h-1zm5,0h1v6h-1zm1,0h1v1h-1zm7,0h1v1h-1z
+m16,0h1v1h-1zm2,-0h1v3h-1zm3,0h2v2h-2zm-35,1h1v2h-1zm2,0h1v5h-1zm1,0h3v1h-3z
+m5,-0h1v2h-1zm2,0h2v2h-2zm3,0h1v1h-1zm3,-0h1v2h-1zm8,0h1v3h-1zm7,0h1v3h-1z
+m6,0h3v1h-3zm4,0h2v1h-2zm-16,1h1v5h-1zm2,0h2v1h-2zm11,0h1v4h-1zm2,0h1v4h-1z
+m1,0h1v1h-1zm-42,1h1v1h-1zm5,0h1v1h-1zm3,0h1v1h-1zm3,0h1v2h-1zm3,0h1v1h-1z
+m15,0h1v2h-1zm8,0h1v1h-1zm3,0h1v1h-1zm3,0h1v1h-1zm-44,1h1v1h-1zm2,-0h1v4h-1z
+m15,0h1v1h-1zm12,0h1v1h-1zm3,-0h1v2h-1zm2,0h2v2h-2zm9,0h1v1h-1zm-38,1h3v1h-3z
+m4,0h1v2h-1zm17,0h1v5h-1zm2,0h1v4h-1zm9,0h3v2h-3zm4,0h1v1h-1zm3,0h1v2h-1z
+m-44,1h2v1h-2zm5,0h1v1h-1zm2,0h1v1h-1zm3,0h7v1h-7zm8,0h1v1h-1zm11,0h3v1h-3z
+m6,0h1v2h-1zm-31,1h1v3h-1zm2,0h1v1h-1zm4,0h2v1h-2zm3,0h1v3h-1zm4,0h1v2h-1z
+m2,0h1v1h-1zm3,0h2v1h-2zm9,0h4v1h-4zm6,0h1v2h-1zm2,0h1v1h-1zm-36,1h1v1h-1z
+m2,0h1v2h-1zm2,0h1v1h-1zm7,0h3v1h-3zm4,0h1v1h-1zm2,0h1v5h-1zm2,0h1v1h-1z
+m2,0h2v3h-2zm17,0h4v1h-4zm-35,1h1v1h-1zm3,0h1v1h-1zm3,0h1v1h-1zm3,0h2v1h-2z
+m4,0h1v1h-1zm8,0h1v1h-1zm2,0h1v3h-1zm2,0h2v1h-2zm4,0h1v1h-1zm3,0h1v3h-1z
+m2,0h1v2h-1zm2,0h1v8h-1zm-40,1h2v1h-2zm8,0h2v1h-2zm6,0h2v1h-2zm5,0h1v2h-1z
+m2,0h1v2h-1zm7,0h1v5h-1zm1,0h1v1h-1zm2,0h1v3h-1zm1,0h1v1h-1zm7,0h1v1h-1z
+m-38,1h1v1h-1zm2,0h5v1h-5zm6,0h1v3h-1zm2,0h1v1h-1zm2,0h1v2h-1zm2,0h1v1h-1z
+m2,0h1v3h-1zm5,0h1v2h-1zm3,0h1v2h-1zm8,0h1v2h-1zm2,0h1v1h-1zm2,0h1v1h-1z
+m4,0h1v3h-1zm1,0h1v1h-1zm-44,1h2v1h-2zm4,0h1v6h-1zm1,0h1v1h-1zm3,0h2v1h-2z
+m4,0h1v2h-1zm2,0h1v2h-1zm4,0h1v2h-1zm4,0h1v3h-1zm3,0h1v3h-1zm3,0h1v4h-1z
+m3,0h2v1h-2zm9,0h1v1h-1zm-39,1h1v2h-1zm5,0h2v1h-2zm7,0h1v1h-1zm8,0h1v1h-1z
+m5,0h1v4h-1zm8,0h1v4h-1zm5,0h1v1h-1zm5,0h1v3h-1zm-44,1h1v1h-1zm2,0h2v1h-2z
+m3,0h1v1h-1zm2,0h1v1h-1zm3,-0h1v2h-1zm6,0h2v2h-2zm4,0h1v2h-1zm11,0h1v1h-1z
+m2,0h1v4h-1zm3,0h3v1h-3zm4,0h1v1h-1zm-34,1h1v1h-1zm3,0h1v1h-1zm2,0h3v1h-3z
+m12,0h2v1h-2zm4,0h1v1h-1zm5,0h1v1h-1zm3,0h1v1h-1zm2,0h3v1h-3zm4,0h1v2h-1z
+m-40,1h3v1h-3zm6,0h1v2h-1zm4,0h1v1h-1zm2,0h1v6h-1zm2,-0h1v1h-1zm2,0h1v2h-1z
+m2,0h1v1h-1zm2,0h2v2h-2zm3,0h2v4h-2zm6,-0h1v1h-1zm6,0h1v10h-1zm2,0h1v2h-1z
+m2,0h1v6h-1zm3,-0h1v1h-1zm-43,1h1v1h-1zm3,0h1v1h-1zm3,0h1v1h-1zm3,0h1v1h-1z
+m5,0h1v1h-1zm4,0h1v1h-1zm2,0h1v7h-1zm3,0h1v1h-1zm5,0h1v1h-1zm3,0h1v5h-1z
+m1,0h1v1h-1zm3,0h1v1h-1zm2,0h1v1h-1zm2,0h1v1h-1zm5,0h1v1h-1zm-36,1h1v5h-1z
+m2,0h1v3h-1zm9,0h1v1h-1zm7,0h2v1h-2zm3,0h2v1h-2zm13,0h1v1h-1zm-42,1h7v1h-7z
+m9,0h1v1h-1zm2,0h1v2h-1zm3,0h2v4h-2zm4,0h1v3h-1zm4,0h1v1h-1zm6,0h1v1h-1z
+m4,0h3v1h-3zm6,0h1v1h-1zm3,0h1v1h-1zm2,0h1v2h-1zm-43,1h1v6h-1zm6,0h1v6h-1z
+m6,0h1v4h-1zm7,-0h1v1h-1zm5,0h1v2h-1zm2,0h2v2h-2zm4,-0h1v1h-1zm12,0h1v3h-1z
+m2,-0h1v1h-1zm-42,1h3v3h-3zm15,0h1v3h-1zm4,0h2v2h-2zm2,-0h1v1h-1zm2,0h1v1h-1z
+m7,0h4v2h-4zm5,-0h3v1h-3zm4,0h1v2h-1zm-32,1h1v2h-1zm19,0h1v2h-1zm2,0h1v1h-1z
+m9,0h1v2h-1zm4,0h2v1h-2zm-32,1h1v2h-1zm7,0h2v1h-2zm4,0h3v1h-3zm5,0h1v1h-1z
+m2,0h1v1h-1zm4,0h2v2h-2zm2,0h1v1h-1zm2,0h2v2h-2zm3,0h1v2h-1zm4,0h1v2h-1z
+m-31,1h1v2h-1zm2,0h2v2h-2zm10,0h2v2h-2zm6,0h1v1h-1zm11,0h2v1h-2zm-41,1h5v1h-5z
+m7,0h2v1h-2zm10,0h2v1h-2zm5,0h2v1h-2zm4,0h2v1h-2zm7,0h1v1h-1zm4,0h2v1h-2z
+m4,0h1v1h-1z" fill="#000000"/>
 </g>
-<g transform="translate(22.677 76.962) scale(2.46)">
-<path d="M0,0h7v1h-7zm8,0h2v1h-2zm4,0h1v2h-1zm4,0h1v1h-1zm3,0h1v1h-1zm5,0h1v1h-1z
-m3,0h1v1h-1zm2,0h2v1h-2zm4,0h1v3h-1zm3,0h2v1h-2zm3,0h2v1h-2zm3,0h1v2h-1z
-m4,0h7v1h-7zm-46,1h1v6h-1zm6,0h1v6h-1zm2,0h1v1h-1zm7,0h1v1h-1zm2,0h1v1h-1z
-m8,0h1v4h-1zm1,0h1v1h-1zm6,0h1v2h-1zm2,0h2v1h-2zm4,0h1v4h-1zm2,0h1v2h-1z
-m3,0h1v2h-1zm3,0h1v6h-1zm6,0h1v6h-1zm-50,1h3v3h-3zm14,0h1v2h-1zm11,0h2v1h-2z
-m7,0h1v1h-1zm3,0h1v1h-1zm11,0h3v3h-3zm-40,1h1v1h-1zm2,0h1v5h-1zm2,0h2v1h-2z
-m3,0h1v3h-1zm4,0h1v3h-1zm2,0h1v3h-1zm3,0h1v8h-1zm4,0h1v7h-1zm1,0h2v1h-2z
-m7,0h1v4h-1zm6,0h1v4h-1zm2,0h1v1h-1zm-35,1h1v1h-1zm2,0h2v1h-2zm3,0h1v4h-1z
-m3,0h2v1h-2zm5,0h1v3h-1zm4,0h2v1h-2zm6,0h2v1h-2zm3,0h1v1h-1zm2,0h1v2h-1z
-m3,0h2v1h-2zm-23,1h1v1h-1zm3,0h1v3h-1zm10,0h1v3h-1zm1,0h1v1h-1zm2,0h1v1h-1z
-m-32,1h5v1h-5zm7,0h1v2h-1zm4,0h1v1h-1zm4,0h1v2h-1zm2,0h1v3h-1zm8,0h1v1h-1z
-m6,0h1v4h-1zm2,0h1v3h-1zm4,0h1v3h-1zm2,0h1v1h-1zm4,0h1v1h-1zm3,0h5v1h-5z
-m-38,1h1v1h-1zm8,0h1v5h-1zm16,0h1v1h-1zm2,0h1v1h-1zm4,0h1v3h-1zm2,0h1v1h-1z
-m2,0h1v4h-1zm-43,1h1v1h-1zm2,0h2v1h-2zm3,0h3v1h-3zm6,0h1v3h-1zm2,0h1v1h-1z
-m8,0h2v2h-2zm2,0h1v1h-1zm2,0h3v1h-3zm4,0h1v1h-1zm11,0h1v4h-1zm4,0h1v1h-1z
-m2,0h1v1h-1zm3,0h1v1h-1zm2,0h2v1h-2zm-50,1h1v3h-1zm2,0h3v1h-3zm4,0h1v4h-1z
-m1,0h2v1h-2zm4,0h1v5h-1zm3,0h1v2h-1zm4,0h2v1h-2zm8,0h1v3h-1zm3,0h1v1h-1z
-m5,0h3v1h-3zm7,0h1v1h-1zm3,0h1v2h-1zm5,0h1v1h-1zm-50,1h1v2h-1zm6,0h1v1h-1z
-m3,0h1v1h-1zm5,0h1v1h-1zm2,0h1v1h-1zm2,0h1v3h-1zm2,0h1v1h-1zm2,0h1v2h-1z
-m4,0h1v1h-1zm3,0h1v1h-1zm2,0h1v2h-1zm3,0h1v1h-1zm2,0h1v3h-1zm1,0h1v1h-1z
-m4,0h1v3h-1zm5,0h3v1h-3zm5,0h1v3h-1zm-48,1h1v1h-1zm5,0h1v4h-1zm11,0h1v5h-1z
-m2,0h1v2h-1zm4,0h1v3h-1zm14,0h1v1h-1zm3,0h1v1h-1zm4,0h1v2h-1zm-40,1h1v1h-1z
-m3,0h3v1h-3zm5,0h2v1h-2zm12,0h1v1h-1zm3,0h1v3h-1zm1,0h1v1h-1zm3,0h3v1h-3z
-m5,0h1v3h-1zm6,0h1v4h-1zm4,0h1v1h-1zm-48,1h2v1h-2zm4,0h1v4h-1zm1,0h1v1h-1z
-m4,0h1v1h-1zm7,0h2v1h-2zm4,0h1v1h-1zm3,0h2v1h-2zm5,0h1v2h-1zm9,0h1v2h-1z
-m6,0h1v3h-1zm2,0h1v1h-1zm5,0h1v2h-1zm-49,1h3v1h-3zm5,0h2v1h-2zm4,0h1v1h-1z
-m3,0h1v1h-1zm2,0h1v1h-1zm3,0h1v1h-1zm6,0h1v2h-1zm2,0h2v1h-2zm5,0h2v1h-2z
-m3,0h1v2h-1zm6,0h3v1h-3zm7,0h2v1h-2zm5,0h1v1h-1zm-41,1h1v1h-1zm3,0h1v2h-1z
-m2,0h1v1h-1zm5,0h1v2h-1zm2,0h1v2h-1zm2,0h1v1h-1zm5,0h1v1h-1zm2,0h1v3h-1z
-m7,0h1v1h-1zm2,0h2v1h-2zm5,0h1v5h-1zm2,0h2v1h-2zm-48,1h2v2h-2zm6,0h1v1h-1z
-m2,0h1v2h-1zm2,0h1v2h-1zm2,0h1v3h-1zm1,0h1v1h-1zm5,0h1v1h-1zm10,0h2v1h-2z
-m3,0h1v1h-1zm2,0h1v1h-1zm4,0h1v1h-1zm8,0h1v3h-1zm2,0h1v5h-1zm4,0h1v3h-1z
-m1,0h1v1h-1zm-50,1h1v1h-1zm7,0h1v4h-1zm8,0h1v2h-1zm2,0h2v2h-2zm3,0h1v3h-1z
-m4,0h2v3h-2zm8,0h1v1h-1zm2,0h1v1h-1zm3,0h3v1h-3zm10,0h2v1h-2zm-48,1h1v1h-1z
-m4,0h3v1h-3zm9,0h1v3h-1zm2,0h1v2h-1zm2,0h1v3h-1zm5,0h1v2h-1zm6,0h1v4h-1z
-m4,0h1v1h-1zm7,0h2v1h-2zm4,0h1v3h-1zm5,0h1v1h-1zm-49,1h1v2h-1zm2,0h2v1h-2z
-m3,0h1v1h-1zm2,0h1v1h-1zm4,0h1v2h-1zm8,0h1v2h-1zm6,0h1v2h-1zm9,0h1v2h-1z
-m2,0h2v1h-2zm5,0h1v4h-1zm7,0h1v1h-1zm2,0h1v3h-1zm2,0h1v2h-1zm-51,1h1v2h-1z
-m2,0h2v2h-2zm3,0h1v1h-1zm4,0h1v1h-1zm7,0h1v2h-1zm4,0h1v2h-1zm5,0h1v2h-1z
-m4,0h2v2h-2zm3,0h1v3h-1zm4,0h2v1h-2zm3,0h1v1h-1zm11,0h1v1h-1zm-46,1h1v4h-1z
-m2,0h2v1h-2zm5,0h1v2h-1zm3,0h2v1h-2zm5,0h1v1h-1zm7,0h1v1h-1zm8,0h2v2h-2z
-m2,0h1v1h-1zm5,0h1v3h-1zm6,0h1v1h-1zm-48,1h1v3h-1zm3,0h1v1h-1zm3,0h1v1h-1z
-m2,0h1v1h-1zm2,0h1v1h-1zm4,0h1v2h-1zm2,0h1v1h-1zm2,0h1v3h-1zm1,0h1v1h-1z
-m12,0h1v1h-1zm3,0h1v3h-1zm4,0h3v1h-3zm6,0h1v1h-1zm7,0h1v1h-1zm-50,1h2v1h-2z
-m6,0h1v2h-1zm2,0h1v1h-1zm2,0h1v1h-1zm2,0h1v2h-1zm2,0h1v1h-1zm6,0h1v4h-1z
-m11,0h1v1h-1zm5,0h1v5h-1zm3,0h1v1h-1zm3,0h1v1h-1zm5,0h1v6h-1zm1,0h1v1h-1z
-m3,0h1v1h-1zm-48,1h1v6h-1zm2,0h1v1h-1zm2,0h1v5h-1zm2,0h1v2h-1zm6,0h1v2h-1z
-m3,0h1v1h-1zm14,0h1v2h-1zm3,0h1v1h-1zm2,0h2v2h-2zm6,0h1v5h-1zm1,0h3v1h-3z
-m6,0h1v1h-1zm-49,1h2v1h-2zm9,0h1v3h-1zm3,0h1v12h-1zm1,0h1v1h-1zm17,0h1v1h-1z
-m9,0h1v1h-1zm9,0h1v1h-1zm-50,1h2v1h-2zm6,0h1v1h-1zm7,0h1v1h-1zm4,0h3v2h-3z
-m14,0h1v2h-1zm4,0h2v1h-2zm4,0h1v2h-1zm4,0h1v1h-1zm3,0h1v1h-1zm3,0h1v2h-1z
-m3,0h1v1h-1zm-49,1h1v2h-1zm9,0h1v5h-1zm4,0h1v3h-1zm18,0h1v1h-1zm2,0h1v1h-1z
-m5,0h1v1h-1zm-41,1h1v2h-1zm5,0h3v1h-3zm4,0h2v1h-2zm4,0h1v1h-1zm2,0h1v1h-1z
-m2,0h2v1h-2zm4,0h1v1h-1zm11,0h1v1h-1zm3,0h1v1h-1zm10,0h3v1h-3zm5,0h3v1h-3z
-m-49,1h1v2h-1zm4,0h1v1h-1zm2,0h1v1h-1zm11,0h1v2h-1zm2,0h1v1h-1zm13,0h2v4h-2z
-m3,0h1v1h-1zm3,0h2v1h-2zm8,0h1v2h-1zm2,0h1v3h-1zm2,0h2v1h-2zm-48,1h1v1h-1z
-m3,0h1v1h-1zm2,0h2v1h-2zm7,0h1v5h-1zm2,0h1v3h-1zm21,0h1v1h-1zm2,0h1v3h-1z
-m2,0h2v1h-2zm3,0h1v1h-1zm5,0h1v4h-1zm-50,1h1v1h-1zm4,0h2v1h-2zm3,0h1v1h-1z
-m12,0h1v3h-1zm2,0h1v1h-1zm9,0h1v2h-1zm2,0h1v1h-1zm3,0h2v1h-2zm6,0h1v3h-1z
-m2,0h1v2h-1zm5,0h1v1h-1zm3,0h1v3h-1zm-50,1h3v1h-3zm4,0h2v1h-2zm4,0h2v1h-2z
-m4,0h1v3h-1zm3,0h1v3h-1zm6,0h2v1h-2zm4,0h1v1h-1zm5,0h1v5h-1zm4,0h1v1h-1z
-m7,0h1v3h-1zm2,0h1v5h-1zm2,0h1v1h-1zm6,0h1v1h-1zm-49,1h2v1h-2zm8,0h1v1h-1z
-m9,0h2v2h-2zm4,0h1v4h-1zm3,0h3v1h-3zm6,0h1v1h-1zm3,0h2v1h-2zm9,0h1v1h-1z
-m3,0h2v1h-2zm-46,1h1v1h-1zm2,0h5v1h-5zm6,0h1v3h-1zm7,0h1v3h-1zm6,0h1v1h-1z
-m3,0h1v1h-1zm2,0h2v1h-2zm7,0h1v4h-1zm14,0h1v1h-1zm-48,1h1v1h-1zm6,0h1v1h-1z
-m2,0h1v2h-1zm3,0h1v1h-1zm6,0h1v2h-1zm2,0h1v2h-1zm5,0h1v1h-1zm2,0h2v1h-2z
-m9,0h1v4h-1zm1,0h2v1h-2zm3,0h1v1h-1zm5,0h1v1h-1zm2,0h2v1h-2zm-47,1h1v4h-1z
-m3,0h2v1h-2zm3,0h1v1h-1zm2,0h1v2h-1zm3,0h1v1h-1zm2,0h1v1h-1zm3,0h1v1h-1z
-m5,0h1v1h-1zm2,0h1v1h-1zm7,0h1v1h-1zm3,0h2v1h-2zm6,0h1v2h-1zm9,0h5v1h-5z
-m-46,1h1v3h-1zm13,0h1v1h-1zm4,0h1v1h-1zm6,0h1v1h-1zm4,0h1v3h-1zm3,0h1v1h-1z
-m6,0h1v1h-1zm7,0h1v1h-1zm2,0h1v1h-1zm3,0h3v1h-3zm-47,1h1v3h-1zm1,0h1v1h-1z
-m2,0h2v1h-2zm3,0h1v1h-1zm3,0h3v1h-3zm4,0h3v2h-3zm6,0h1v1h-1zm2,0h1v1h-1z
-m2,0h1v4h-1zm4,0h2v1h-2zm4,0h1v1h-1zm3,0h1v3h-1zm3,0h1v1h-1zm2,0h3v1h-3z
-m4,0h1v2h-1zm2,0h2v1h-2zm4,0h1v3h-1zm-47,1h1v2h-1zm3,0h1v2h-1zm2,0h1v3h-1z
-m1,0h1v1h-1zm3,0h1v4h-1zm1,0h1v1h-1zm15,0h1v1h-1zm2,0h2v1h-2zm3,0h1v3h-1z
-m3,0h2v1h-2zm3,0h1v3h-1zm3,0h2v1h-2zm7,0h1v1h-1zm-50,1h1v4h-1zm5,0h2v1h-2z
-m3,0h1v2h-1zm3,0h1v3h-1zm5,0h1v5h-1zm1,0h1v1h-1zm2,0h1v1h-1zm3,0h3v1h-3z
-m5,0h1v1h-1zm4,0h1v1h-1zm10,0h1v1h-1zm2,0h1v1h-1zm3,0h1v1h-1zm2,0h1v1h-1z
-m-49,1h1v2h-1zm2,0h1v1h-1zm11,0h1v1h-1zm2,0h1v2h-1zm6,0h3v1h-3zm4,0h1v1h-1z
-m4,0h1v3h-1zm2,0h1v1h-1zm3,0h1v2h-1zm9,0h1v1h-1zm2,0h1v1h-1zm5,0h1v1h-1z
-m-47,1h5v1h-5zm8,0h1v1h-1zm5,0h1v2h-1zm4,0h1v3h-1zm2,0h1v1h-1zm2,0h1v1h-1z
-m4,0h1v1h-1zm8,0h1v1h-1zm3,0h2v1h-2zm5,0h1v8h-1zm4,0h2v1h-2zm3,0h1v1h-1z
-m-49,1h1v1h-1zm16,0h2v1h-2zm3,0h1v1h-1zm4,0h2v2h-2zm6,0h1v2h-1zm4,0h1v1h-1z
-m7,0h2v1h-2zm4,0h2v2h-2zm4,0h1v1h-1zm-47,1h1v1h-1zm3,0h4v1h-4zm5,0h3v1h-3z
-m11,0h1v1h-1zm2,0h1v5h-1zm3,0h2v1h-2zm6,0h2v1h-2zm4,0h1v1h-1zm3,0h1v4h-1z
-m1,0h1v1h-1zm2,0h1v2h-1zm2,0h1v1h-1zm3,0h1v6h-1zm1,0h1v1h-1zm2,0h1v2h-1z
-m-43,1h3v1h-3zm4,0h2v1h-2zm6,0h1v1h-1zm3,0h1v2h-1zm2,0h1v2h-1zm5,0h3v4h-3z
-m5,0h1v1h-1zm9,0h1v1h-1zm-42,1h7v1h-7zm8,0h1v2h-1zm5,0h2v2h-2zm3,0h1v2h-1z
-m3,0h2v1h-2zm3,0h1v1h-1zm4,0h1v1h-1zm6,0h1v1h-1zm2,0h1v2h-1zm2,0h2v1h-2z
-m3,0h1v1h-1zm2,0h1v1h-1zm5,0h1v1h-1zm3,0h1v2h-1zm-49,1h1v6h-1zm6,0h1v6h-1z
-m9,0h1v1h-1zm2,0h2v1h-2zm14,0h1v2h-1zm6,0h1v3h-1zm1,0h1v1h-1zm4,0h2v1h-2z
-m9,0h2v2h-2zm-49,1h3v3h-3zm7,0h1v1h-1zm2,0h1v5h-1zm3,0h1v1h-1zm8,0h1v1h-1z
-m3,0h3v1h-3zm7,0h1v1h-1zm4,0h1v1h-1zm3,0h1v2h-1zm6,0h2v2h-2zm2,0h1v1h-1z
-m-39,1h1v2h-1zm4,0h1v1h-1zm3,0h1v1h-1zm2,0h4v1h-4zm9,0h1v1h-1zm2,0h2v1h-2z
-m10,0h1v2h-1zm3,0h1v2h-1zm9,0h1v2h-1zm2,0h1v1h-1zm-43,1h1v1h-1zm4,0h1v1h-1z
-m3,0h2v1h-2zm3,0h1v2h-1zm3,0h1v3h-1zm3,0h1v3h-1zm2,0h2v1h-2zm5,0h1v1h-1z
-m3,0h2v1h-2zm7,0h2v3h-2zm4,0h2v1h-2zm3,0h1v2h-1zm-37,1h1v1h-1zm3,0h2v1h-2z
-m9,0h1v1h-1zm2,0h1v2h-1zm4,0h1v1h-1zm3,0h2v1h-2zm6,0h2v1h-2zm9,0h1v1h-1z
-m3,0h1v2h-1zm-50,1h5v1h-5zm7,0h3v1h-3zm5,0h2v1h-2zm4,0h1v1h-1zm3,0h2v1h-2z
-m3,0h1v1h-1zm9,0h1v1h-1zm2,0h2v1h-2zm3,0h3v1h-3zm8,0h2v1h-2z" fill="#000000"/>
+<g transform="translate(188.702 -119.367)">
+<path d="M56.693,-73.701h17.008v17.008h-17.008z" fill="#000000"/>
+<path d="M63.543,-70.709h3.307v11.024h-3.307zm-3.858,3.858h11.024v3.307h-11.024z" fill="#ffffff"/>
 </g>
-<g transform="translate(22.677 76.962)">
-<path d="M56.693,56.693h17.008v17.008h-17.008z" fill="#000000"/>
-<path d="M63.543,59.685h3.307v11.024h-3.307zm-3.858,3.858h11.024v3.307h-11.024z" fill="#ffffff"/>
+<g transform="translate(188.702 -0)">
+<text x="0" y="-274.976" font-size="11" font-weight="bold">Zahlteil</text>
+<text x="0" y="-90.709" font-size="8" font-weight="bold">Währung</text>
+<text x="0" y="-78.709" font-size="10">CHF</text>
 </g>
-<g transform="translate(22.677 220.841)">
-<text x="0" y="6.4" font-size="8" font-weight="bold">Valuta</text>
-<text x="0" y="19.6" font-size="10">CHF</text>
-<text x="45.354" y="6.4" font-size="8" font-weight="bold">Importo</text>
-<path d="M45.854,20.104l0,-8.004l8.004,0m96.378,0l8.004,0l0,8.004m0,25.512l0,8.004l-8.004,0m-96.378,0l-8.004,0l0,-8.004" stroke="#000000" fill="none"/>
+<g transform="translate(231.222 -0)">
+<text x="0" y="-90.709" font-size="8" font-weight="bold">Betrag</text>
+<text x="0" y="-78.709" font-size="10">100.00</text>
 </g>
-<g transform="translate(195.591 41.877)">
-<text x="0" y="6.4" font-size="8" font-weight="bold">Conto</text>
-<text x="0" y="19.6" font-size="10">CH19 0900 0000 6900 28219</text>
-<text x="0" y="36" font-size="8" font-weight="bold">Beneficiario</text>
-<text x="0" y="49.2" font-size="10">Croce Rossa Svizzera - Sezione del</text>
-<text x="0" y="61.2" font-size="10">Sottoceneri</text>
-<text x="0" y="73.2" font-size="10">Via alla Campagna 9</text>
-<text x="0" y="85.2" font-size="10">CH-6900 Lugano</text>
-<text x="0" y="101.6" font-size="8" font-weight="bold">Debitore</text>
-<path d="M0.5,115.304l0,-8.004l8.004,0m185.669,0l8.004,0l0,8.004m0,53.858l0,8.004l-8.004,0m-185.669,0l-8.004,0l0,-8.004" stroke="#000000" fill="none"/>
+<g transform="translate(352.12 -0)">
+<text x="0" y="-277.376" font-size="8" font-weight="bold">Konto / Zahlbar an</text>
+<text x="0" y="-265.376" font-size="10">CH93 0076 2011 6238 5295 7</text>
+<text x="0" y="-253.376" font-size="10">Lea Simmen</text>
+<text x="0" y="-241.376" font-size="10">Weinbergstrasse 31</text>
+<text x="0" y="-229.376" font-size="10">5502 Hunzenschwil</text>
+<text x="0" y="-213.976" font-size="8" font-weight="bold">Zahlbar durch (Name/Adresse)</text>
+<path d="M0.375,-147.614l0,8.129l8.129,0m212.598,0l8.129,0l0,-8.129m0,-53.858l0,-8.129l-8.129,0m-212.598,0l-8.129,0l0,8.129" stroke="#000000" stroke-width="0.75" fill="none"/>
+</g>
+<g transform="translate(14.173 -0)">
+<text x="0" y="-274.976" font-size="11" font-weight="bold">Empfangsschein</text>
+<text x="0" y="-259.134" font-size="6" font-weight="bold">Konto / Zahlbar an</text>
+<text x="0" y="-249.534" font-size="8">CH93 0076 2011 6238 5295 7</text>
+<text x="0" y="-239.934" font-size="8">Lea Simmen</text>
+<text x="0" y="-230.334" font-size="8">Weinbergstrasse 31</text>
+<text x="0" y="-220.734" font-size="8">5502 Hunzenschwil</text>
+<text x="0" y="-208.734" font-size="6" font-weight="bold">Zahlbar durch (Name/Adresse)</text>
+<path d="M0.375,-143.172l0,8.129l8.129,0m129.175,0l8.129,0l0,-8.129m0,-53.858l0,-8.129l-8.129,0m-129.175,0l-8.129,0l0,8.129" stroke="#000000" stroke-width="0.75" fill="none"/>
+<text x="0" y="-90.709" font-size="6" font-weight="bold">Währung</text>
+<text x="0" y="-81.109" font-size="8">CHF</text>
+</g>
+<g transform="translate(51.024 -0)">
+<text x="0" y="-90.709" font-size="6" font-weight="bold">Betrag</text>
+<text x="0" y="-81.109" font-size="8">100.00</text>
+</g>
+<text x="117.678" y="-59.528" font-size="6" font-weight="bold">Annahmestelle</text>
+<path d="M174.529,-0l0,-275.272m0,-8.504l0,-14.173m-174.529,0l595.899,0" stroke="#000000" stroke-width="0.5" fill="none"/>
+<g transform="translate(171.468 -274.847) scale(0.006)">
+<path d="M131.754,-359.388c-33.041,54.539,-52.384,110.154,-52.384,192.144c0,62.702,15.27,120.654,41.122,167.596l567.598,-926.232c10.25,-16.724,34.279,-23.091,63.969,-5.805c33.06,19.242,71.495,30.268,112.507,30.268
+c123.676,0,223.937,-100.261,223.937,-223.937c0,-123.676,-100.261,-223.937,-223.937,-223.937c-76.348,0,-143.773,38.208,-184.195,96.548l-548.617,893.353zm728.561,-904.861c75.929,0,137.48,61.551,137.48,137.48
+c0,75.929,-61.551,137.48,-137.48,137.48c-75.929,0,-137.48,-61.551,-137.48,-137.48c0,-75.929,61.551,-137.48,137.48,-137.48z" fill="#000000"/>
+</g>
+<g transform="translate(177.591 -274.847) scale(-0.006 0.006)">
+<path d="M131.754,-359.388c-33.041,54.539,-52.384,110.154,-52.384,192.144c0,62.702,15.27,120.654,41.122,167.596l567.598,-926.232c10.25,-16.724,34.279,-23.091,63.969,-5.805c33.06,19.242,71.495,30.268,112.507,30.268
+c123.676,0,223.937,-100.261,223.937,-223.937c0,-123.676,-100.261,-223.937,-223.937,-223.937c-76.348,0,-143.773,38.208,-184.195,96.548l-548.617,893.353zm728.561,-904.861c75.929,0,137.48,61.551,137.48,137.48
+c0,75.929,-61.551,137.48,-137.48,137.48c-75.929,0,-137.48,-61.551,-137.48,-137.48c0,-75.929,61.551,-137.48,137.48,-137.48z" fill="#000000"/>
 </g>
 </g>
 </svg>
