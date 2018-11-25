@@ -14,7 +14,6 @@ To generate PNG files, create the QR bill by passing a `PNGCanvas` instance:
     import java.nio.file.Files;
     import java.nio.file.Path;
     import java.nio.file.Paths;
-    import java.time.LocalDate;
     
     public class QRBillExample {
     
@@ -31,7 +30,7 @@ To generate PNG files, create the QR bill by passing a `PNGCanvas` instance:
             bill.setDebtor(debtor);
 
             PNGCanvas canvas = new PNGCanvas(144);
-            byte[] png = QRBill.generate(bill, QRBill.BillFormat.A6LandscapeSheet, canvas);
+            byte[] png = QRBill.generate(bill, canvas);
     
             Path path = Paths.get("qrbill.png");
             try {
