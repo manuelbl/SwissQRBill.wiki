@@ -35,6 +35,10 @@ If the bill is printed on a sheet of paper without perforation, either a scissor
 
 ## 4.2.1 Zeichensatz
 
-The specification says to use UTF-8 as the encoding – without being any more specific. This library assumes that it refers to how the QR code should be encoded. 
+The specification says to use UTF-8 as the encoding – without being any more specific. It probably refers to how the QR code should be encoded. However, that's not how QR codes work. They can and should split text into several segments. Each segment is then encoded with the optimal mode in order to achieve the minimal length. The numeric mode, which can only encode digits, is the most efficient and should be applied to parts of the text. Any QR code scanner will still be able to read the QR code.
+
+The specification should have said not to use *Extended Channel Interpretation mode segments*, which are outside the official QR code standard.
+
+This library stays on the safe side and uses a single segment encoded in byte mode (interpreted as UTF-8) and does not optimize for minimal bit length.
 
 ...to be continued...
