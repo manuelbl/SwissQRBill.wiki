@@ -41,4 +41,16 @@ The specification should have said not to use *Extended Channel Interpretation m
 
 This library stays on the safe side and uses a single segment encoded in byte mode (interpreted as UTF-8) and does not optimize for minimal bit length.
 
+
+## 4.2.3 Element Trennzeichen
+
+The text embedded in the QR code can use LF or CR + LF as separator. This library uses LF when generating the QR code text as a simple measure to reduce the bit length of the QR code and increase the size of the individual blocks. It can process both types of separator when processing the embedded text. (Using a sequence of two characters as a separator was a major mistake in MS-DOS and should never have been allowed in the QR bill standard.)
+
+
+## 4.2.4 Lieferung von Datenelementen
+
+This rule is interpreted such that there is always a linefeed after the *trailer* field as the subsequent *bill information* field is not of type A and therefore always present. The line feed after the *bill information* field is omitted if it is the last field, i.e. if no alternative schemes are present.
+
+Unfortunately, the examples in Appendix A always include the alternative scheme fields even if they are empty. This library only includes them if they have a value and only as many as they have a value.
+
 ...to be continued...
