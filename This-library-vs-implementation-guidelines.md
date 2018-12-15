@@ -35,7 +35,9 @@ If the bill is printed on a sheet of paper without perforation, either a scissor
 
 ## 4.2.1 Zeichensatz
 
-The specification says to use UTF-8 as the encoding – without being any more specific. It probably refers to how the QR code should be encoded. However, that's not how QR codes work. They can and should split text into several segments. Each segment is then encoded with the optimal mode in order to achieve the minimal length. The numeric mode, which can only encode digits, is the most efficient and should be applied to parts of the text. Any QR code scanner will still be able to read the QR code.
+The specification says to use UTF-8 as the encoding – without being any more specific. It probably refers to how the QR code should be encoded. If so, this should have been specified in chapter 5. If not, it makes no sense as the QR bill is about different output formats such as paper (no encoding), SVG (all XML encodings are valid), PDF (uses its own encoding mechanisms), PDF (no encoding) etc. 
+
+Even if it refers to the QR code encoding, that's not how QR codes work. They can split text into several segments. Each segment is then encoded with the optimal mode in order to achieve the minimal length. The numeric mode, which can only encode digits, is the most efficient and should be applied to parts of the text. Any QR code scanner will still be able to read the QR code.
 
 The specification should have said not to use *Extended Channel Interpretation mode segments*, which are outside the official QR code standard.
 
@@ -53,4 +55,36 @@ This rule is interpreted such that there is always a linefeed after the *trailer
 
 Unfortunately, the examples in Appendix A always include the alternative scheme fields even if they are empty. This library only includes them if they have a value and only as many as they have a value.
 
-...to be continued...
+
+## 4.4.3 Zusätzliche Informationen
+
+The same as chapter 3.5.4, this chapter says that the fields *Ustrd* (unstructured message) and *StrdBkginf* (bill information) combined must not exceed 140 characters. Chapter 4.3.3 *Datenelemente in der QR-Rechnung* however allows 140 character for each of them. This library follows chapter 4.3.3.
+
+The chapter additionally says that the first two characters of the bill information are reserved as a code for the rule how to interpret the rest of the field value. It should probably say the two characters following "//" (slash slash).
+
+
+## 4.4.4 Alternative Verfahren / Alternative schemes
+
+This chapter does not mention where the names of the alternative procedures are coming from. They aren't a fixed label and they aren't part of the QR code data. It is obviously assumed that whoever generates the QR bill and adds alternative procedures knows the name – which makes sense. However, it's the only element on the QR bill that cannot easily be reproduced by scanning the QR code and generating a new QR payment part and receipt. (The language is also missing. So a regenerated QR bill might be in a different language.)
+
+
+## 5.3 Modul Mindestgrösse
+
+This chapter makes no sense. The QR code must be 46mm by 46mm in size and the error correction level and data content is given. Therefore, module size is a result of the other parameters and cannot be chosen. 
+
+For the maximum QR code with 117 by 117 modules, the smallest module size becomes 0.39mm, slightly below the *recommended* value.
+
+
+## 5.4 Abmessung des Swiss QR Code beim Ausdruck
+
+This chapter mandates the use of vector graphics to scale the QR code. Does this rule out the use of pixel graphics format at all? This library supports PNG as well and describes that a sufficient high resolution should be used (about 200dpi or higher). By implementing a *Canvas* class, additional pixel formats can be supported.
+
+
+## 5.4.2 Erkennungszeichen
+
+In order to place the Swiss cross in the center of the QR code, this library first removes all modules that would overlap with the Swiss cross (or rather with an area of 7mm by 7mm). All remaining modules are fully visible and not hidden under the cross or partially cut off by the white margin around the cross.
+
+
+## Appendix A: Beispiele
+
+The QR code in the examples has a strange horizontal alignment. This library left aligns it with the title and amount section.
