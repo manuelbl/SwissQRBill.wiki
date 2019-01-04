@@ -1,4 +1,4 @@
-# Welcome to the Swiss QR Bill Wiki
+# Welcome to the Wiki of Swiss QR Bill (for Java and .NET)
 
 This wiki provides additional information about the open-source Java library for generating Swiss QR invoices.
 
