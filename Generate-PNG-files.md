@@ -42,6 +42,8 @@ To generate PNG files, create the QR bill by passing a `PNGCanvas` instance:
         }
     }
 
+Also see [C# code](https://github.com/manuelbl/SwissQRBill.NET/blob/master/Examples/PNGGeneration/Program.cs)
+
 To create the `PNGCanvas` instance you have to specify the PNG resolution (in pixels per inch). A resolution of at least 144 pixel/in is recommended as the QR code can have rather small blocks that should still be readable by a QR code reader. 144 pixel/in is what Apple would call "Retina" or what is known as "High DPI" in Windows.
 
 Note: The generation of PNG files requires far more computing power (takes far more time) than the generation of PDF or SVG files.
