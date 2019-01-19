@@ -23,10 +23,14 @@ The specification says to use a line width of 0.75pt for the corner marks and re
 
 This chapter says that the fields *Ustrd* (unstructured message) and *StrdBkginf* (bill information) combined must not exceed 140 characters. Chapter 4.3.3 *Datenelemente in der QR-Rechnung* however allows 140 character for each of them. This library follows chapter 4.3.3.
 
+The chapter does not give any details how the address should be displayed. While a Swiss address street before house number and postal code before town, it's the other way round in the UK or in the USA. So should foreign addresses be displayed according to Swiss convention or according to the convention of the respective country? This library always uses the Swiss convention.
+
+And what about the country code? None of the examples shows a country. It's only part of the data embedded in the QR code. This library shows the country code at the start of the address line with postal code and town for all countries except Switzerland and Liechtenstein.
+
 
 ## 3.7 Hinweise zur QR-Rechnung im PDF-Format / Notes about the QR-bill in PDF format
 
-I expect issues with QR bills printed and then sent in to bank for processing or taken to the post office. PDF software usually adds an additional margin to the document and then scales it to 95% to fit on the sheet. So the resulting payment part and receipt don't have the expected size. It will be impossible to teach people to do it correctly.
+Issues are to be expected with QR bills printed and then sent in to bank for processing or taken to the post office. PDF software usually adds an additional margin to the document and then scales it to 95% to fit on the sheet. So the resulting payment part and receipt don't have the expected size. It will be impossible to teach people to do it correctly.
 
 Even if the printed document is not scaled, the next problem might arise: most printers have difficulties printing close to the edge of the paper, in particular at the bottom of the document. So they will likely omit text close to the edge.
 
@@ -38,8 +42,6 @@ If the bill is printed on a sheet of paper without perforation, either a scissor
 The specification says to use UTF-8 as the encoding – without being any more specific. It probably refers to how the QR code should be encoded. If so, this should have been specified in chapter 5. If not, it makes no sense as the QR bill is about different output formats such as paper (no encoding), SVG (all XML encodings are valid), PDF (uses its own encoding mechanisms), PDF (no encoding) etc. 
 
 Even if it refers to the QR code encoding, that's not how QR codes work. They can split text into several segments. Each segment is then encoded with the optimal mode in order to achieve the minimal length. The numeric mode, which can only encode digits, is the most efficient and should be applied to parts of the text. Any QR code scanner will still be able to read the QR code.
-
-The specification should have said not to use *Extended Channel Interpretation mode segments*, which are outside the official QR code standard.
 
 This library stays on the safe side and uses a single segment encoded in byte mode (interpreted as UTF-8) and does not optimize for minimal bit length.
 
