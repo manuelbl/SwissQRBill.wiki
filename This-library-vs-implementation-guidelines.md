@@ -16,12 +16,10 @@ The dimension of the payment part is given as *A6* sheet and 148mm by 105mm, thu
 
 ## 3.5.3 Bereich Betrag / Amount section — 3.5.4 Bereich Angaben / Information section
 
-The specification says to use a line width of 0.75pt for the corner marks and refers to graphics file that can be downloaded. These files use a line width of 0.8pt. This library uses 0.75pt.
+The specification says to use a line width of 0.75pt for the corner marks and refers to graphics file that can be downloaded. These files use a line width of 0.8pt. The style guide also specifies 0.75pt. This library uses 0.75pt.
 
 
 ## 3.5.4 Bereich Angaben / Information section
-
-This chapter says that the fields *Ustrd* (unstructured message) and *StrdBkginf* (bill information) combined must not exceed 140 characters. Chapter 4.3.3 *Datenelemente in der QR-Rechnung* however allows 140 character for each of them. This library follows chapter 4.3.3.
 
 The chapter does not give any details how the address should be displayed. While a Swiss address street before house number and postal code before town, it's the other way round in the UK or in the USA. So should foreign addresses be displayed according to Swiss convention or according to the convention of the respective country? This library always uses the Swiss convention.
 
@@ -57,12 +55,14 @@ This rule is interpreted such that there is always a linefeed after the *trailer
 
 Unfortunately, the examples in Appendix A always include the alternative scheme fields even if they are empty. This library only includes them if they have a value and only as many as they have a value.
 
+## 4.3.3 Datenelemente in der QR-Rechnung / Data elements in the QR-bill
+
+Chapters 3.5.4 and 4.4.3 say that the fields *Ustrd* (unstructured message) and *StrdBkginf* (bill information) combined must not exceed 140 characters. This chapter allows 140 character for each of them. It should mention the additional constraint as it is the most relevant chapter for the data elements. This library enforces the additional constraint.
+
 
 ## 4.4.3 Zusätzliche Informationen / Additional information
 
-The same as chapter 3.5.4, this chapter says that the fields *Ustrd* (unstructured message) and *StrdBkginf* (bill information) combined must not exceed 140 characters. Chapter 4.3.3 *Datenelemente in der QR-Rechnung* however allows 140 character for each of them. This library follows chapter 4.3.3.
-
-The chapter additionally says that the first two characters of the bill information are reserved as a code for the rule how to interpret the rest of the field value. It should probably say the two characters following "//" (slash slash).
+The chapter says that the first two characters of the bill information are reserved as a code for the rule how to interpret the rest of the field value. It should probably say the two characters following "//" (slash slash).
 
 
 ## 4.4.4 Alternative Verfahren / Alternative schemes
