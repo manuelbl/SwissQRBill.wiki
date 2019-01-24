@@ -42,7 +42,7 @@ The following modifications are made. For each affected field, a warning message
 | Message key         | Error               | Affected fields |
 | :---                | :---                | :---            |
 | replaced_unsupported_characters | Invalid characters have been replaced by either a space character (for invalid white space) or by a dot (for other invalid characters). | All text fields |
-| field_clipped | The field has been clipped to not exceed the maximum length | Unstructured message, all fields of creditors and debitors |
+| field_clipped | The field has been clipped to not exceed the maximum length | Unstructured message‡, all fields of creditors and debitors |
 
 
 ## Error messages
@@ -52,7 +52,7 @@ The following error messages are generated in case a validation fails:
 | Message key         | Error               | Affected fields |
 | :---                | :---                | :---            |
 | field_is_mandatory  | The value is *null* or empty but the field is mandatory | Mandatory and dependent fields according to IGQR 4.3.3 |
-| field_value_too_long | The provided value exceeds the maximum length for this field | Bill information, alternative schemes data/instruction |
+| field_value_too_long | The provided value exceeds the maximum length for this field | Bill information, alternative schemes data/instruction, unstructured message‡ |
 | amount_in_valid_range | The amount is either < 0.01 or > 999999999.99 | Amount |
 | currency_is_chf_or_eur | The currency is neither CHF nor EUR | Currency |
 | account_is_ch_li_iban | The IBAN does not start with CH or LI | IBAN |
@@ -70,6 +70,8 @@ The following error messages are generated in case a validation fails:
 | valid_number | The amount is not a number (e.g. contains letters) | Amount† |
 
 † Error messages marked with a dagger (†) can only occur when the embedded QR code text is parsed and validated. If the text has a completely invalid format, the message *valid_data_structure* is generated with a reference to the *QR Type* field.
+
+‡ If the combined length of the unstructured message and the bill information exceed 140 characters, the *field_value_too_long* error is added to both fields. If the bill information is empty and the unstructured message exceeds 140 characters, it is truncated and the *field_clipped* warning is raised.
 
 
 ### Note on mandatory and dependent fields
