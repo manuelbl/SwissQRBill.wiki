@@ -52,7 +52,8 @@ The following error messages are generated in case a validation fails:
 | Message key         | Error               | Affected fields |
 | :---                | :---                | :---            |
 | field_is_mandatory  | The value is *null* or empty but the field is mandatory | Mandatory and dependent fields according to IGQR 4.3.3 |
-| field_value_too_long | The provided value exceeds the maximum length for this field | Bill information, alternative schemes data/instruction, unstructured message‡ |
+| field_value_too_long | The provided value exceeds the maximum length for this field | Bill information‡, alternative schemes data/instruction |
+| additional_info_too_long | The unstructured message and the bill information combined exceed the maximum length of 140 characters. This error is only generated if both fields are not empty. | bill information, unstructured message |
 | amount_in_valid_range | The amount is either < 0.01 or > 999999999.99 | Amount |
 | currency_is_chf_or_eur | The currency is neither CHF nor EUR | Currency |
 | account_is_ch_li_iban | The IBAN does not start with CH or LI | IBAN |
@@ -61,7 +62,7 @@ The following error messages are generated in case a validation fails:
 | valid_qr_ref_no | If the IBAN is a QR IBAN, the reference must contain a QR reference. The references uses invalid characters, is too long or has an invalid check digit | Reference |
 | mandatory_for_qr_iban | The IBAN contains a QR IBAN (a number between 30000 and 31999 at positions 5 to 9), so the reference number is mandatory. However, *null* or an empty string was found. | Reference |
 | valid_country_code | The country code is invalid. Expected format: two letters | Country of creditor and debitor |
-| adress_type_conflict | In the creditor's and debtor's address, either the fields *addressLine1* and *addressLine2* are can be used or the fields *street*, *houseNo*, *postalCode* and *town*. Fields of both sets were used and therefore the address type (*combined elements* or *structured*) is conflicting. | Creditor and debitor |
+| address_type_conflict | In the creditor's and debtor's address, either the fields *addressLine1* and *addressLine2* are can be used or the fields *street*, *houseNo*, *postalCode* and *town*. Fields of both sets were used and therefore the address type (*combined elements* or *structured*) is conflicting. | Creditor and debitor |
 | alt_scheme_max_exceed | The maximum of two alternative schemes (procedures) has been exceeded | Alternative Schemes |
 | bill_info_invalid | The structured bill information is invalid. If provided, it must start with "//" and be at least 4 characters long. | Bill Information |
 | valid_data_structure | The embedded QR code text has an invalid format | QR Type† |
@@ -71,7 +72,7 @@ The following error messages are generated in case a validation fails:
 
 † Error messages marked with a dagger (†) can only occur when the embedded QR code text is parsed and validated. If the text has a completely invalid format, the message *valid_data_structure* is generated with a reference to the *QR Type* field.
 
-‡ If the combined length of the unstructured message and the bill information exceed 140 characters, the *field_value_too_long* error is added to both fields. If the bill information is empty and the unstructured message exceeds 140 characters, it is truncated and the *field_clipped* warning is raised.
+‡ If both the unstructured message and the bill information are non empty, the combined length of 140 characters is checked and – if violated – two *additional_info_too_long* errors are raised. If the unstructured message is empty and the bill information is longer than 140 characters, the *field_value_too_long* error is raised. If the bill information is empty and the unstructured message exceeds 140 characters, it is truncated and the *field_clipped* warning is raised.
 
 
 ### Note on mandatory and dependent fields
