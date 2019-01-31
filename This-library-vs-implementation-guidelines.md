@@ -3,10 +3,7 @@ Schweizer Implementation Guidelines QR-Rechnung](https://www.paymentstandards.ch
 
 Generally, the German version seems to be source version and therefore the prime reference while the English version seems to be a translation (it has even some untranslated part).
 
-
-## 1.4 Referenzdokumente / Reference documents
-
-The mentioned document *Gestaltungsvorgaben und -empfehlungen für die QR- Rechnung* (style guide) is not yet available.
+The library also implements the *Gestaltungsvorgaben und -empfehlungen für die QR- Rechnung* ([style guide](https://www.paymentstandards.ch/dam/downloads/Style-Guide-QR-bill.zip))
 
 
 ## 3.3 Papierformat und -qualität / Paper format and quality
@@ -16,7 +13,7 @@ The dimension of the payment part is given as *A6* sheet and 148mm by 105mm, thu
 
 ## 3.5.3 Bereich Betrag / Amount section — 3.5.4 Bereich Angaben / Information section
 
-The specification says to use a line width of 0.75pt for the corner marks and refers to graphics file that can be downloaded. These files use a line width of 0.8pt. The style guide also specifies 0.75pt. This library uses 0.75pt.
+The specification says to use a line width of 0.75pt for the corner marks and refers to graphics file that can be downloaded. However, the graphics files use a line width of 0.8pt. The style guide also specifies 0.75pt. This library uses 0.75pt.
 
 
 ## 3.5.4 Bereich Angaben / Information section
@@ -46,7 +43,7 @@ This library stays on the safe side and uses a single segment encoded in byte mo
 
 ## 4.2.3 Element Trennzeichen / Separator element
 
-The text embedded in the QR code can use LF or CR + LF as separator. This library uses LF when generating the QR code text as a simple measure to reduce the bit length of the QR code and increase the size of the individual blocks. It can process both types of separator when processing the embedded text. (Using a sequence of two characters as a separator was a major mistake in MS-DOS and should never have been allowed in the QR bill standard.)
+The text embedded in the QR code can use LF or CR + LF as separator. This library uses LF when generating the QR code text as a simple measure to reduce the bit length of the QR code and increase the size of the individual blocks. It can process both types of separator when processing the embedded text. (Using a sequence of two characters as a separator was a costly mistake in MS-DOS and should never have been allowed in the QR bill standard.)
 
 
 ## 4.2.4 Lieferung von Datenelementen / Delivery of the data elements
@@ -54,6 +51,7 @@ The text embedded in the QR code can use LF or CR + LF as separator. This librar
 This rule is interpreted such that there is always a linefeed after the *trailer* field as the subsequent *bill information* field is not of type A and therefore always present. The line feed after the *bill information* field is omitted if it is the last field, i.e. if no alternative schemes are present.
 
 Unfortunately, the examples in Appendix A always include the alternative scheme fields even if they are empty. This library only includes them if they have a value and only as many as they have a value.
+
 
 ## 4.3.3 Datenelemente in der QR-Rechnung / Data elements in the QR-bill
 
@@ -84,12 +82,12 @@ This chapter mandates the use of vector graphics to scale the QR code. Does this
 
 ## 5.4.2 Erkennungszeichen / Recognition characters
 
-In order to place the Swiss cross in the center of the QR code, this library first removes all modules that would overlap with the Swiss cross (or rather with an area of 7mm by 7mm). All remaining modules are fully visible and not hidden under the cross or partially cut off by the white margin around the cross.
+In order to place the Swiss cross in the center of the QR code, this library first removes all modules (QR codes pixels) that would overlap with the Swiss cross (or rather with an area of 7mm by 7mm). All remaining modules are fully visible and not hidden under the cross or partially cut off by the white margin around the cross.
 
 
 ## Appendix A: Beispiele / Examples
 
-The QR code in the examples has a strange horizontal alignment. This library left aligns it with the title and amount section. It still fulfils the requirement of 5mm white space.
+The QR code in the examples has a strange horizontal alignment in contradiction to the style guide. This library follows the style guide.
 
 In the tables of examples all fields are included even if they are empty. In the QR code of the sample examples, the empty alternative scheme fields are omitted. This library only includes the alternative scheme fields if they have a value.
 
