@@ -45,6 +45,8 @@ This library stays on the safe side and uses a single segment encoded in byte mo
 
 The text embedded in the QR code can use LF or CR + LF as separator. This library uses LF when generating the QR code text as a simple measure to reduce the bit length of the QR code and increase the size of the individual blocks. It can process both types of separator when processing the embedded text. (Using a sequence of two characters as a separator was a costly mistake in MS-DOS and should never have been allowed in the QR bill standard.)
 
+A trailing line feed is not allowed as the line feed serves as a separator. However, QR bills with a trailing line feed seem to occur in the wild and they would cause problems. Therefore, this library silently ignores the trailing line feed when decodes the QR code text.
+
 
 ## 4.2.4 Lieferung von Datenelementen / Delivery of the data elements
 
