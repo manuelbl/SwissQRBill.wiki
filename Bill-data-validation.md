@@ -54,7 +54,7 @@ The following error messages are generated in case a validation fails:
 | field_is_mandatory  | The value is *null* or empty but the field is mandatory | Mandatory and dependent fields according to IGQR 4.3.3 |
 | field_value_too_long | The provided value exceeds the maximum length for this field | Bill information‡, alternative schemes data/instruction |
 | additional_info_too_long | The unstructured message and the bill information combined exceed the maximum length of 140 characters. This error is only generated if both fields are not empty. | bill information, unstructured message |
-| amount_in_valid_range | The amount is either < 0.01 or > 999999999.99 | Amount |
+| amount_in_valid_range | The amount is either < 0.00 or > 999999999.99 | Amount |
 | currency_is_chf_or_eur | The currency is neither CHF nor EUR | Currency |
 | account_is_ch_li_iban | The IBAN does not start with CH or LI | IBAN |
 | account_is_valid_iban | The IBAN is invalid: it uses invalid characters, has an invalid check digit or is not 21 characters long | IBAN |
@@ -80,6 +80,10 @@ The following error messages are generated in case a validation fails:
 The creditor is mandatory and consists of eight fields. Out of this eight fields, *name* and *country* are mandatory and either *addressLine2* or *postalCode* and *town* are mandatory. If the creditor is completely missing, five error messages will be added - one for each of the five mandatory fields.
 
 The debtor is optional and consist of eight fields. If all the fields are empty or *null*, the debtor is assumed to be omitted and no error is generated. If a single field is not empty or *null*, then the debtor is assumed to be present and the five mandatory fields are checked: for each one that is empty or *null*, an error messages is added.
+
+### Note on line feeds
+
+The specification says that line feeds are only allowed to separate lines but not at the end (cf 4.2.3). This is different from how a text editor usually saves text. It does not come as a surprise that QR bills with trailing line feeds have appeared. This library silently ignores the trailing line feeds even though they would be invalid.
 
 ## Field keys
 
