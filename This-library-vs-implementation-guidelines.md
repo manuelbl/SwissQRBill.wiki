@@ -1,4 +1,4 @@
-The *SwissQRBill* library implements version 2.0 of the [Swiss Payment Standards 2018 –
+The *SwissQRBill* library implements version 2.1 of the [Swiss Payment Standards 2019 –
 Schweizer Implementation Guidelines QR-Rechnung](https://www.paymentstandards.ch/dam/downloads/ig-qr-bill-de.pdf) ([English version](https://www.paymentstandards.ch/dam/downloads/ig-qr-bill-en.pdf)). Overall, the document is easy to understand and concise. However, there are minor contradictions and questions how to interpret the specification. This page details how this library implements parts of the specification with room for interpretation.
 
 Generally, the German version seems to be source version and therefore the prime reference while the English version seems to be a translation (it has even some untranslated part).
@@ -58,6 +58,8 @@ Unfortunately, the examples in Appendix A always include the alternative scheme 
 
 
 ## 4.3.3 Datenelemente in der QR-Rechnung / Data elements in the QR-bill
+
+For the data element `CcyAmt` (amount), it says to include it without leading zeros. While everybody agrees that it should be `37.50` and not `037.50` or even `000037.50`, there is no universal agreement regarding amounts smaller than 1.00. Is it supposed to be `0.50` or `.50`? While the intent of the specification was probably `0.50`, it in fact says to remove the leading zero, i.e. to use `.50`. However, all generators seem to implement `0.50`. Most scanners accept `0.50`; very few scanners reject `0.50` and a few reject `.50`. For best interoperability, this library includes the leading zero for amounts smaller than 1.00, i.e. 0.50 is written as `0.50`. This discussion only affects the encoded QR code text, not the human-readable display.
 
 Chapters 3.5.4 and 4.4.3 say that the fields *Ustrd* (unstructured message) and *StrdBkginf* (bill information) combined must not exceed 140 characters. This chapter allows 140 character for each of them. It should mention the additional constraint as it is the most relevant chapter for the data elements. This library enforces the additional constraint.
 
