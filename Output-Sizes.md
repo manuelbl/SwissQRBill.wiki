@@ -1,6 +1,6 @@
 
 
-![Output Sizes](https://raw.githubusercontent.com/wiki/manuelbl/SwissQRBill/images/output-sizes?sanitize=true)
+<img alt="Output Sizes" src="https://raw.githubusercontent.com/wiki/manuelbl/SwissQRBill/images/output_sizes.png?sanitize=true" width="50%">
 
 | Output Size | Size | Description | Use |
 | --- | --- | --- | --- |
