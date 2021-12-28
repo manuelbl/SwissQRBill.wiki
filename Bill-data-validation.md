@@ -42,7 +42,7 @@ The following modifications are made. For each affected field, a warning message
 | Message key         | Error               | Affected fields |
 | :---                | :---                | :---            |
 | replaced_unsupported_characters | Invalid characters have been replaced by either a space character (for invalid white space) or by a dot (for other invalid characters). | All text fields |
-| field_clipped | The field has been clipped to not exceed the maximum length | Unstructured message‡, all fields of creditors and debitors |
+| field_value_clipped | The field has been clipped to not exceed the maximum length | Unstructured message‡, all fields of creditors and debitors |
 
 
 ## Error messages
@@ -51,24 +51,26 @@ The following error messages are generated in case a validation fails:
 
 | Message key         | Error               | Affected fields |
 | :---                | :---                | :---            |
-| field_is_mandatory  | The value is *null* or empty but the field is mandatory | Mandatory and dependent fields according to IGQR 4.3.3 |
-| field_value_too_long | The provided value exceeds the maximum length for this field | Bill information‡, alternative schemes data/instruction |
-| additional_info_too_long | The unstructured message and the bill information combined exceed the maximum length of 140 characters. This error is only generated if both fields are not empty. | bill information, unstructured message |
-| amount_in_valid_range | The amount is either < 0.00 or > 999999999.99 | Amount |
-| currency_is_chf_or_eur | The currency is neither CHF nor EUR | Currency |
-| account_is_ch_li_iban | The IBAN does not start with CH or LI | IBAN |
-| account_is_valid_iban | The IBAN is invalid: it uses invalid characters, has an invalid check digit or is not 21 characters long | IBAN |
-| valid_iso11649_creditor_ref | If the IBAN is not a QR IBAN, the reference must be empty or a valid ISO 11649 creditor reference. The non-empty reference does not start with "RF", uses invalid characters, has an invalid length or invalid check digit | Reference |
-| valid_qr_ref_no | If the IBAN is a QR IBAN, the reference must contain a QR reference. The references uses invalid characters, is too long or has an invalid check digit | Reference |
-| mandatory_for_qr_iban | The IBAN contains a QR IBAN (a number between 30000 and 31999 at positions 5 to 9), so the reference number is mandatory. However, *null* or an empty string was found. | Reference |
-| valid_country_code | The country code is invalid. Expected format: two letters | Country of creditor and debitor |
-| address_type_conflict | In the creditor's and debtor's address, either the fields *addressLine1* and *addressLine2* are can be used or the fields *street*, *houseNo*, *postalCode* and *town*. Fields of both sets were used and therefore the address type (*combined elements* or *structured*) is conflicting. | Creditor and debitor |
-| alt_scheme_max_exceed | The maximum of two alternative schemes (procedures) has been exceeded | Alternative Schemes |
-| bill_info_invalid | The structured bill information is invalid. If provided, it must start with "//" and be at least 4 characters long. | Bill Information |
-| valid_data_structure | The embedded QR code text has an invalid format | QR Type† |
-| supported_version | The embedded QR code text uses a version not supported by this library | Version† |
-| supported_coding_type | The embedded QR code text uses a coding type not supported by this library | Coding type† |
-| valid_number | The amount is not a number (e.g. contains letters) | Amount† |
+| field_value_missing  | The value is *null* or empty but the field is mandatory | Mandatory and dependent fields according to IGQR 4.3.3 |
+| field_value_too_long| The provided value exceeds the maximum length for this field | Bill information‡, alternative schemes data/instruction |
+| additional_info_too_long| The unstructured message and the bill information combined exceed the maximum length of 140 characters. This error is only generated if both fields are not empty. | bill information, unstructured message |
+| amount_outside_valid_range | The amount is either < 0.00 or > 999999999.99 | Amount |
+| currency_not_chf_or_eur | The currency is neither CHF nor EUR | Currency |
+| account_iban_not_from_ch_or_li | The IBAN does not start with CH or LI | IBAN |
+| account_iban_invalid | The IBAN is invalid: it uses invalid characters, has an invalid check digit or is not 21 characters long | IBAN |
+| ref_invalid | The reference is invalid. It is neither a valid QR reference nor a valid ISO 11640 reference. | Reference |
+| qr_ref_missing | QR reference is missing; it is mandatory for payments to a QR-IBAN account. | Reference |
+| cred_ref_invalid_use_for_qr_iban | For payments to a QR-IBAN account, a QR reference is required. An ISO 11649 reference may not be used. | Reference |
+| qr_ref_invalid_use_for_non_qr_iban | A QR reference is only allowed for payments to a QR-IBAN account. | Reference |
+| ref_type_invalid | Reference type should be one of "QRR", "SCOR" and "NON" and match the reference. | Reference type |
+| country_code_invalid| The country code is invalid. Expected format: two letters | Country of creditor and debitor |
+| address_type_conflict| In the creditor's and debtor's address, either the fields *addressLine1* and *addressLine2* are can be used or the fields *street*, *houseNo*, *postalCode* and *town*. Fields of both sets were used and therefore the address type (*combined elements* or *structured*) is conflicting. | Creditor and debitor |
+| alt_scheme_max_exceed| The maximum of two alternative schemes (procedures) has been exceeded | Alternative Schemes |
+| bill_info_invalid| The structured bill information is invalid. If provided, it must start with "//" and be at least 4 characters long. | Bill Information |
+| data_structure_invalid| The embedded QR code text has an invalid format | QR Type† |
+| version_unsupported| The embedded QR code text uses a version not supported by this library | Version† |
+| coding_type_unsupported| The embedded QR code text uses a coding type not supported by this library | Coding type† |
+| number_invalid| The amount is not a number (e.g. contains letters) | Amount† |
 
 † Error messages marked with a dagger (†) can only occur when the embedded QR code text is parsed and validated. If the text has a completely invalid format, the message *valid_data_structure* is generated with a reference to the *QR Type* field.
 
@@ -104,6 +106,7 @@ The specification says that line feeds are only allowed to separate lines but no
 | Creditor town | creditor.town |
 | Creditor country code | creditor.countryCode |
 | Reference | reference |
+| Reference type | referenceType |
 | Unstructured message | unstructuredMessage |
 | Bill information | billInformation |
 | Debtor name | debtor.name |
