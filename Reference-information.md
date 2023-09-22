@@ -2,12 +2,14 @@
 
 The basic specification document.
 
-- [SIX – Swiss Implementation Guidelines QR-bill](https://www.paymentstandards.ch/dam/downloads/ig-qr-bill-en.pdf) (PDF, English)
-- [SIX – Schweizer Implementation Guidelines QR-Rechnung](https://www.paymentstandards.ch/dam/downloads/ig-qr-bill-de.pdf) (PDF, German)
-- [SIX – Technical information about QR-IID and QR-IBAN](https://www.paymentstandards.ch/dam/downloads/qr-iid_qr-iban-en.pdf) (PDF, English)
-- [SIX – Fachliche Informationen zur QR-IID und QR-IBAN](https://www.paymentstandards.ch/dam/downloads/qr-iid_qr-iban-de.pdf) (PDF, German)
-- [SIX – Verarbeitungsregeln QR-Rechnung](https://www.paymentstandards.ch/dam/downloads/processing-rules-de.pdf) (PDF, German)
-- [SIX – Style Guide QR-bill](https://www.paymentstandards.ch/dam/downloads/style-guide-qr-bill.zip) (.zip file with PDF documents, English, German, French, Italian)
+- [SIX – Swiss Implementation Guidelines QR-bill](https://www.six-group.com/dam/download/banking-services/standardization/qr-bill/ig-qr-bill-v2.2-en.pdf) (PDF, English)
+- [SIX – Schweizer Implementation Guidelines QR-Rechnung](https://www.six-group.com/dam/download/banking-services/standardization/qr-bill/ig-qr-bill-v2.2-de.pdf) (PDF, German)
+- [SIX – Technical information about QR-IID and QR-IBAN](https://www.six-group.com/dam/download/banking-services/standardization/qr-bill/qr-iid-iban-en.pdf) (PDF, English)
+- [SIX – Fachliche Informationen zur QR-IID und QR-IBAN](https://www.six-group.com/dam/download/banking-services/standardization/qr-bill/qr-iid-iban-de.pdf) (PDF, German)
+- [SIX – Processing Rules for QR-bills](https://www.six-group.com/dam/download/banking-services/standardization/qr-bill/processing-rules-qr-bill-v1.2-en.pdf) (PDF, English)
+- [SIX – Verarbeitungsregeln QR-Rechnung](https://www.six-group.com/dam/download/banking-services/standardization/qr-bill/processing-rules-qr-bill-v1.2-de.pdf) (PDF, German)
+- [SIX – Style Guide QR-bill](https://www.six-group.com/dam/download/banking-services/standardization/qr-bill/style-guide-qr-bill-en.pdf) (PDF, English)
+- [SIX – Style Guide QR-Rechnung](https://www.six-group.com/dam/download/banking-services/standardization/qr-bill/style-guide-qr-bill-de.pdf) (PDF, German)
 
 **Swiss Payment Standards 2018 / ISO 20022**
 
