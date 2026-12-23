@@ -1,4 +1,4 @@
-**Example 1: With QR IBAN, QR reference and additional information, in German**
+**Example 1: With regular IBAN, ISO 11649 reference and additional information, in German**
 
 ![QR Invoice Example 1](https://raw.githubusercontent.com/wiki/manuelbl/SwissQRBill/images/qr-invoice-e1.svg?sanitize=true)
 
@@ -6,7 +6,7 @@
 
 ![QR Invoice Example 2](https://raw.githubusercontent.com/wiki/manuelbl/SwissQRBill/images/qr-invoice-e2.svg?sanitize=true)
 
-**Example 3: With additional information, structured bill information and alternative procedures, in English**
+**Example 3: With QR-IBAN, QR reference, additional information and structured bill information, in English**
 
 ![QR Invoice Example 3](https://raw.githubusercontent.com/wiki/manuelbl/SwissQRBill/images/qr-invoice-e3.svg?sanitize=true)
 
